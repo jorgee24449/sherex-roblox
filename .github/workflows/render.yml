@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: sudo apt-get update && sudo apt-get install -y xvfb libgl1-mesa-dri libgl1-mesa-glx
+      - run: sudo apt-get update && sudo apt-get install -y xvfb libgl1 libglx-mesa0 libgl1-mesa-dri
       - run: npm install
       - run: sed -i 's/setVideoImage(/setVideoImageFormat(/g' remotion.config.ts
       - run: xvfb-run -a npx remotion render src/index.ts Sherex out/video.mp4 --gl=swangle
