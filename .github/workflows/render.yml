@@ -11,9 +11,9 @@ jobs:
         with:
           node-version: 20
       - run: npm install
+      - run: sed -i 's/setVideoImage(/setVideoImageFormat(/g' remotion.config.ts
       - run: npx remotion render src/index.ts Sherex out/video.mp4
       - uses: actions/upload-artifact@v4
         with:
           name: video-pronto
           path: out/video.mp4
-          
