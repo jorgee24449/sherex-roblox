@@ -1,0 +1,25 @@
+{
+  "name": "sherex-roblox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vídeo 3D estilo Roblox: a cidade onde ninguém pode falar sherex",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render Sherex out/sherex.mp4"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.0.0",
+    "@remotion/cli": "4.0.528",
+    "@remotion/google-fonts": "4.0.528",
+    "@remotion/three": "4.0.528",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.528",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/three": "0.170.0",
+    "typescript": "^5.5.0"
+  }
+}
