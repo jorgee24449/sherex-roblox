@@ -12,7 +12,7 @@ jobs:
           node-version: 20
       - run: npm install
       - run: sed -i 's/setVideoImage(/setVideoImageFormat(/g' remotion.config.ts
-      - run: npx remotion render src/index.ts Sherex out/video.mp4
+      - run: npx remotion render src/index.ts Sherex out/video.mp4 --gl=angle
       - uses: actions/upload-artifact@v4
         with:
           name: video-pronto
